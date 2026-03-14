@@ -1,10 +1,19 @@
 <?php
 /*
-Plugin Name: Google News Follow us
-Description: Ajoute un bouton follow-us Google News à la fin de chaque article.
-Version: 1.1
-Author: Mathieu RIANDET
+Plugin Name:       Google News Follow Us
+Description:       Ajoute un bloc Gutenberg "Suivez-nous sur Google News" dans les articles ou templates GeneratePress Elements.
+Version:           1.1
+Author:            Mathieu RIANDET
+Requires at least: 5.8
+Requires PHP:      7.4
+Tested up to:      6.7
+License:           GPL v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       gnews-follow-gp
+Update URI:        false
 */
+
+if ( ! defined( 'ABSPATH' ) ) exit;
 
 function gnf_register_block() {
     wp_register_script(
