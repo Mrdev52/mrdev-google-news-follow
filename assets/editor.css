@@ -1,0 +1,34 @@
+.gnf-container{
+	display:flex;
+	flex-direction:column;
+	justify-content: center;
+	align-items: center;
+	margin-top: 20px;
+	gap: 1em;
+}
+
+
+.btn-gnf{
+	display: inline-flex;
+    align-items: center;
+    padding: 10px;
+    text-decoration: none;
+	border: 1px solid #000;
+	color: #000!important;
+	font-weight: 700;
+	background-color: #fff!important;
+}
+
+.btn-gnf:hover {
+	color: #000!important;
+	border-top-color: #0f9d58;
+	border-right-color: #eb4132;
+	border-bottom-color: #4086f4;
+	border-left-color: #f8a808;
+	background-color: #fff!important;
+}
+
+.btn-gnf svg {
+    vertical-align: middle!important;
+    margin-left: 0.75em;
+}
